@@ -11,6 +11,8 @@ Tüm veriler arama motoruna (FTS) eklenir
 
 Kullanıcı arama kutusuna yazdıkça sonuçlar anlık gösterilir
 
+----------------------------------------------------------------
+----------------------------------------------------------------
 
 Özellikler:
 
